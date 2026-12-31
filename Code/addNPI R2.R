@@ -1,3 +1,8 @@
+# Early step, before the numbered scripts: adds NPIs to payments by matching names.
+# Input: Open Payments and Part D files, 2013 to 2017
+# Output: OP_Name.csv, Prescriber_Name.csv, OP.csv, Prescriber.csv
+# Kept for the record: its paths point to the authors' own computers. See README.md in this folder.
+
 # Installing
 install.packages("readr")
 install.packages("qdapRegex")

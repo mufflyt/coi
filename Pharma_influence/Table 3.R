@@ -1,3 +1,7 @@
+# Table 3: median and quartiles of payments, for each drug. Code/4_3_Table_3.R is the later version.
+# Output: T3.csv
+# Kept for the record: its paths point to the authors' own computers. See README.md in this folder.
+
 install.packages('reshape')
 library(reshape)
 install.packages('reshape2')

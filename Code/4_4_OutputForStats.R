@@ -1,3 +1,8 @@
+# Files for the statisticians: doctors, payments and prescriptions, with drug classes.
+# Input: StudyGroup_Final.csv, paymentSummary.csv, Prescriber.csv, both class files
+# Output: StudyGroup.rds, PaySum.rds, Prescriber.rds
+# Kept for the record: its paths point to the authors' own computers. See README.md in this folder.
+
 
 # Installing
 install.packages("readr")

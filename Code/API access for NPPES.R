@@ -1,3 +1,8 @@
+# Looks up doctors' NPIs by name and state in the online NPPES registry.
+# Input: a csv of names
+# Output: the same csv with what the registry returned
+# Kept for the record: its paths point to the authors' own computers. See README.md in this folder.
+
 ##### Originally was NPI3.R from Surkov
 # use library so R can make an API call
 setwd("~/Dropbox/workforce/scraper/Scraper_results_2019")

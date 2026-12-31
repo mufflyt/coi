@@ -1,3 +1,7 @@
+# Joins the web-search lists of OBGYNs into one.
+# Output: goba_scraper_merged.csv, GOBA.csv
+# Kept for the record: its paths point to the authors' own computers. See README.md in this folder.
+
 # Setup to Create GOBA file----
 # Set libPaths.
 rm(list = setdiff(ls(), lsf.str()))

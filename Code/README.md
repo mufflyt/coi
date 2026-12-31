@@ -33,8 +33,9 @@ also has a second pass that ignores the city. The second one has a syntax error,
 run it as it is.
 
 The rest are helpers and early drafts: `API access for NPPES.R` looks up NPIs online,
-`fuzzy_matching (1).R` matches names in R, and `addNPI R2.R` and `pharma_influence_6_*.R`
-came before the numbered steps. Files that start with `_del_` were replaced.
+`addNPI R2.R` and `pharma_influence_6_*.R` came before the numbered steps, and
+`fuzzy_matching (1).R` tries out name matching on lists of residents, not on this study's
+doctors. Files that start with `_del_` were replaced.
 
 ## Names you will meet
 

@@ -1,3 +1,8 @@
+# Tries out matching names that are close but not the same, on lists of residents.
+# Input: two lists of names, read from the web
+# Output: none saved
+# Kept for the record: its paths point to the authors' own computers. See README.md in this folder.
+
 library(dplyr)
 applicants <- read.csv(url("https://www.dropbox.com/s/o4j1h7tqbmb5746/pull_All_Years_rename_56.csv?raw=1"))%>% pull(x)
 residents <- read.csv(url("https://www.dropbox.com/s/7v67tpo8v52q58k/pull_residents_distinct_23.csv?raw=1")) %>% pull(x)

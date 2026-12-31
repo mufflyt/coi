@@ -1,3 +1,7 @@
+# Prepares the source files: Physician Compare, NPPES, the OBGYN list, rural areas, Open Payments.
+# Output: a smaller copy of each file, and taxonomy.csv
+# Kept for the record: its paths point to the authors' own computers. See README.md in this folder.
+
 ## Setup file
 
 # Loading

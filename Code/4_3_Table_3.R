@@ -1,3 +1,8 @@
+# Table 3: median and quartiles of payments, for each drug.
+# Input: paymentSummary.csv, Payment_Class.csv
+# Output: T3.csv
+# Kept for the record: its paths point to the authors' own computers. See README.md in this folder.
+
 install.packages('reshape')
 library(reshape)
 install.packages('reshape2')

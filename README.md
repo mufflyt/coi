@@ -16,9 +16,9 @@ There are two generations of work. **For anything new, start with `paymentstudie
 | [`paymentstudies`](paymentstudies) | R package for two later studies: first payments about mirabegron (Myrbetriq) and about Imvexxy | Current, with automatic tests |
 | [`Code`](Code) | The original study's scripts: eight drug classes, starting with 2013 data | Kept for the record |
 | [`Pharma_influence`](Pharma_influence) | Another 2020 version of those scripts, with the missing-data work, demographics and manuscript tables | Kept for the record |
-| [`Reference_Data`](Reference_Data), `Payment_Class.csv` | States by ACOG district, and the drugs in each class | Used by the original study |
+| [`Payment_Class.csv`](Payment_Class.csv) | The drugs in each class | Used by the original study |
 | [`Protocol`](Protocol) | The approved research proposal | |
-| [`docs/original-readme.md`](docs/original-readme.md) | The first README: working notes and code fragments | Not results |
+| [`docs`](docs) | Guide to every other folder and file, and the first README with its working notes | |
 | `zzDeprecated`, files starting with `_del_` | Replaced scripts | Not used |
 
 ## Try it

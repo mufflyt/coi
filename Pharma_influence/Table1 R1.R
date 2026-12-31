@@ -1,3 +1,7 @@
+# Table 1: the doctors' characteristics. Code/4_1_Table_1.R is the later version.
+# Output: T1.csv
+# Kept for the record: its paths point to the authors' own computers. See README.md in this folder.
+
 setwd("C:/Users/jguido/Dropbox (Personal)/Pharma_Influence/Guido_Working_file")
 
 # Installing

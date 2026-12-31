@@ -109,6 +109,26 @@ create_imvexxy_figures()      # the three Imvexxy figures
 Each writes a PNG and a PDF of every figure. To draw a rerun's own Imvexxy figures, give
 its folder: `create_imvexxy_figures("rerun_imvexxy/tables/tables")`.
 
+## All the functions
+
+| Function | What it does |
+|---|---|
+| `check_rerun_setup()` | Checks that this computer and these files can rerun a study |
+| `list_study_steps()` | Lists a study's steps, in the order they run |
+| `rerun_study()` | Runs the steps and saves the tables and a run record |
+| `compare_with_saved()` | Compares new tables with the saved ones, value by value |
+| `create_practice_files()` | Makes invented files to practice on |
+| `create_mirabegron_figures()` | Draws Figures 1 to 4 of the paper, with the four functions below |
+| `create_flow_diagram()` | Who was studied |
+| `create_prescribing_over_time()` | Prescribing in the years around the first payment |
+| `create_payment_types_figure()` | Payments by type and year |
+| `create_additional_prescriptions()` | The additional prescriptions of each paid doctor |
+| `create_imvexxy_figures()` | Draws the three Imvexxy figures |
+
+Each has a help page, such as `?rerun_study`. The numbers behind the figures are explained
+in [`inst/extdata`](inst/extdata/README.md), and the studies' own code in
+[`inst/frozen`](inst/frozen/README.md).
+
 ## What used to stand in the way
 
 | Problem | Now |
