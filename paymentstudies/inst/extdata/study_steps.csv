@@ -1,0 +1,12 @@
+study,step,what_it_does,frozen_function,saved_folder,needs_later_files,needs_step
+mirabegron,main,"The main result, the change before the payment and six sensitivity analyses",run_myrbetriq_study,tables,no,
+mirabegron,addendum_1,"Table 1, years around the payment, payment types and amounts",run_added_analyses,tables_added,no,main
+mirabegron,addendum_2,"Earlier payments from other companies, time of year, growth taken out",run_second_addendum,tables_second,no,main
+mirabegron,addendum_3,"Dollars and the prescribing that follows",run_third_addendum,tables_third,no,main
+mirabegron,addendum_4,"Hidden counts, a longer look back, other drugs, one fixed period",run_fourth_addendum,tables_fourth,yes,main
+mirabegron,addendum_5,"The update with 2023 and 2024",run_fifth_addendum,tables_fifth,yes,main
+mirabegron,addendum_6,"One definition of an OBGYN in every year",run_sixth_addendum,tables_sixth,yes,main
+mirabegron,addendum_7,"Payments by type and year, who was paid",run_seventh_addendum,tables_seventh,no,main
+mirabegron,addendum_8,"The chance of prescribing more, medians, claims ratio",run_eighth_addendum,tables_eighth,no,main
+imvexxy,checks,"The checks of the real files that come before any answer",run_drug_study,validation,yes,
+imvexxy,answer,"The main result and every added analysis",run_drug_study,tables,yes,checks

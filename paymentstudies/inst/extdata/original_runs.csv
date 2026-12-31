@@ -1,0 +1,14 @@
+study,item,value
+mirabegron,duckdb,1.5.5
+mirabegron,payments,open_payments_merged_2013_2024.duckdb
+mirabegron,partd,medicare_partd_v12.duckdb
+mirabegron,partd_later,medicare_partd_2023_2024.duckdb
+mirabegron,link_1,CMS_Open_Payments_Profile_Supplement.csv
+mirabegron,link_2,OP_Matched_smaller.csv
+imvexxy,R,4.6.2
+imvexxy,duckdb,1.5.5
+imvexxy,payments,open_payments_merged_2013_2024.duckdb
+imvexxy,partd,medicare_partd_v12.duckdb
+imvexxy,partd_later,medicare_partd_2023_2024.duckdb
+imvexxy,link_1,CMS_Open_Payments_Profile_Supplement.csv
+imvexxy,link_2,OP_Matched_smaller.csv

@@ -1,0 +1,17 @@
+part,analysis,reading
+1. Earlier trend,First paid 2017 to 2021,The earlier trend is there too.
+2. Hidden counts,Number of claims,The direction doesn't depend on how hidden counts are read.
+2. Hidden counts,Number of claims,Hidden counts alone could explain a difference in the number of claims.
+2. Hidden counts,Number of claims,Hidden counts as 0: passes the plan's earlier trend rule.
+2. Hidden counts,Number of claims,Hidden counts as 10: passes the plan's earlier trend rule.
+3. Other drugs,Vesicare,"Descriptive only, because the groups were already changing differently before the payment: 6.4 points (95% CI 1.2 to 7.4)."
+3. Other drugs,Gemtesa,No clear difference: 82.0 points (95% CI 77.1 to 86.0).
+3. Other drugs,Osphena,"Pilot estimate only, too few newly paid doctors: -1.6 points (95% CI -7.2 to 4.4)."
+3. Other drugs,Intrarosa,No estimate: too few newly paid doctors.
+3. Other drugs,Vaginal estrogens,"Pilot estimate only, too few newly paid doctors: 8.0 points (95% CI -4.2 to 13.8)."
+3. Added check,"Osphena, all active OBGYNs","Pilot estimate only, too few newly paid doctors: -1.7 points (95% CI -8.6 to 4.8)."
+3. Added check,"Intrarosa, all active OBGYNs",No estimate: too few newly paid doctors.
+3. Added check,"Vaginal estrogens, all active OBGYNs","Pilot estimate only, too few newly paid doctors: 7.0 points (95% CI 0.6 to 25.7)."
+3. Added check,Vaginal estrogens without Premarin,"Pilot estimate only, too few newly paid doctors: 8.0 points (95% CI -4.2 to 13.8)."
+3. Added check,"Vesicare, not paid about Myrbetriq","Descriptive only, because the groups were already changing differently before the payment: 12.1 points (95% CI 7.5 to 13.8)."
+4. Protocol,"Eight classes, 2014 to 2017",Cross-sectional. It can't show what came first.

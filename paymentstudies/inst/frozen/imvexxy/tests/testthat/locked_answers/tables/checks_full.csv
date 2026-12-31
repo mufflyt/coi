@@ -1,0 +1,7 @@
+check,measured,must_be,passed
+Duplicates,0,0,TRUE
+Joins,0,0,TRUE
+Link,1,at least 0.9,TRUE
+Share paid,0.9442,at least 0.4,TRUE
+Agreement,1,at least 0.85,TRUE
+Both sides,0,0,TRUE

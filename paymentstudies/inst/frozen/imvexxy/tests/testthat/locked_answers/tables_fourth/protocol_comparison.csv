@@ -1,0 +1,17 @@
+payment,class,paid_doctors,unpaid_doctors,paid_prescribers,unpaid_prescribers,paid_share,unpaid_share,odds_ratio,odds_low,odds_high,odds_p,odds_p_holm,paid_class_doctors,unpaid_class_doctors,paid_mean_share,unpaid_mean_share,share_difference,share_low,share_high,share_p,share_p_holm,note
+Any payment,Anti infective,1122,78,0,0,0,0,NA,NA,NA,NA,NA,709,0,0,NA,NA,NA,NA,NA,NA,No payment named a listed drug
+Any payment,Anticholinergics for overactive bladder,1122,78,0,0,0,0,NA,NA,NA,NA,NA,1122,78,0,0,NA,NA,NA,NA,NA,No visible claims for a promoted drug
+Any payment,Antiviral,1122,78,0,0,0,0,NA,NA,NA,NA,NA,0,0,NA,NA,NA,NA,NA,NA,NA,No payment named a listed drug
+Any payment,Bisphosphonates,1122,78,0,0,0,0,NA,NA,NA,NA,NA,0,0,NA,NA,NA,NA,NA,NA,NA,Too few doctors with claims in the class for the share
+Any payment,Hormone therapy single ingredient therapy,1122,78,0,0,0,0,NA,NA,NA,NA,NA,0,0,NA,NA,NA,NA,NA,NA,NA,No payment named a listed drug
+Any payment,Oral Combined Estrogen and Progestin Products for Hormone Therapy,1122,78,0,0,0,0,NA,NA,NA,NA,NA,0,0,NA,NA,NA,NA,NA,NA,NA,No payment named a listed drug
+Any payment,Transdermal estrogen,1122,78,0,0,0,0,NA,NA,NA,NA,NA,0,0,NA,NA,NA,NA,NA,NA,NA,No payment named a listed drug
+Any payment,Vaginal Estrogen Hormone Therapy,1122,78,912,58,0.8128342245989305,0.7435897435897436,1.3892759007155229,0.8095568045173719,2.384128596707398,0.23278138549221128,1,912,58,1,1,NA,NA,NA,NA,NA,"Promoted drugs are the whole class, so the share can't differ"
+Payment naming a drug of the class,Anti infective,0,1200,0,0,NA,0,NA,NA,NA,NA,NA,0,709,NA,0,NA,NA,NA,NA,NA,No payment named a listed drug
+Payment naming a drug of the class,Anticholinergics for overactive bladder,402,798,0,0,0,0,NA,NA,NA,NA,NA,402,798,0,0,NA,NA,NA,NA,NA,No visible claims for a promoted drug
+Payment naming a drug of the class,Antiviral,0,1200,0,0,NA,0,NA,NA,NA,NA,NA,0,0,NA,NA,NA,NA,NA,NA,NA,No payment named a listed drug
+Payment naming a drug of the class,Bisphosphonates,225,975,0,0,0,0,NA,NA,NA,NA,NA,0,0,NA,NA,NA,NA,NA,NA,NA,Too few doctors with claims in the class for the share
+Payment naming a drug of the class,Hormone therapy single ingredient therapy,0,1200,0,0,NA,0,NA,NA,NA,NA,NA,0,0,NA,NA,NA,NA,NA,NA,NA,No payment named a listed drug
+Payment naming a drug of the class,Oral Combined Estrogen and Progestin Products for Hormone Therapy,0,1200,0,0,NA,0,NA,NA,NA,NA,NA,0,0,NA,NA,NA,NA,NA,NA,NA,No payment named a listed drug
+Payment naming a drug of the class,Transdermal estrogen,0,1200,0,0,NA,0,NA,NA,NA,NA,NA,0,0,NA,NA,NA,NA,NA,NA,NA,No payment named a listed drug
+Payment naming a drug of the class,Vaginal Estrogen Hormone Therapy,126,1074,105,865,0.8333333333333334,0.8054003724394786,1.306741520040645,0.7915148212063274,2.1573486111045486,0.2956005594100174,1,105,865,1,1,NA,NA,NA,NA,NA,"Promoted drugs are the whole class, so the share can't differ"
