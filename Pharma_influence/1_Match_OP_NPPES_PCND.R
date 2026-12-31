@@ -1,3 +1,7 @@
+# Matches Open Payments profiles to NPIs through NPPES, then Physician Compare.
+# Output: studygroupR2.csv, PCND.csv, and the lists left unmatched
+# Kept for the record: its paths point to the authors' own computers. See README.md in this folder.
+
 # Installing
 # install.packages("readr")
 # install.packages("qdapRegex")

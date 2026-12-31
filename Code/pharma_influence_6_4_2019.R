@@ -1,3 +1,7 @@
+# First draft, June 2019: reads the prescribing, payment and drug code files.
+# Replaced by the numbered scripts.
+# Kept for the record: its paths point to the authors' own computers. See README.md in this folder.
+
 #Wor, on merge between docs and drugs and companies and drugs
 
 #Add more of a data dictionary for each variable

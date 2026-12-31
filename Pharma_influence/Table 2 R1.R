@@ -1,3 +1,7 @@
+# Table 2: payments by category. Code/4_2_Table_2.R is the later version.
+# Output: T2.csv, AllPaymentData.csv
+# Kept for the record: its paths point to the authors' own computers. See README.md in this folder.
+
 setwd("C:/Users/jguido/Dropbox (Personal)/Pharma_Influence/Guido_Working_file")
 
 # Installing

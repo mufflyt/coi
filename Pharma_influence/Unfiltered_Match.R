@@ -1,3 +1,7 @@
+# Tries again to match payments without an NPI, using every Part D prescriber.
+# Needs OP_Name from an earlier script in the same session.
+# Kept for the record: its paths point to the authors' own computers. See README.md in this folder.
+
 OP_Name <- OP_Name[OP_Name$NPI =="",]
 
 Prescriber_13 <- read.delim("D:/muffly/data/Originals/PartD_Prescriber_PUF_NPI_13/PartD_Prescriber_PUF_NPI_13.txt", stringsAsFactors=FALSE)

@@ -1,3 +1,7 @@
+# Matches Physician Compare to Open Payments by name.
+# Output: studygroupR2.csv, PCND.csv
+# Kept for the record: its paths point to the authors' own computers. See README.md in this folder.
+
 # Installing
 install.packages("readr")
 install.packages("qdapRegex")
