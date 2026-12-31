@@ -38,7 +38,7 @@ All five come from the original study. None shows a result to rely on.
 
 | Image | What it shows |
 |---|---|
-| [`op plus MPUPS.png`](../Images/op%20plus%20MPUPS.png) | How the two sources are joined, with an invented Dr. Alpha. The two examples at the top are swapped: the prescribing one belongs over Medicare, and the payments one over Open Payments |
+| [`op plus MPUPS.png`](../Images/op%20plus%20MPUPS.png) | How the two sources are joined, with an invented Dr. Alpha. Redrawn on December 31, 2026 by [`draw_data_sources.R`](../Images/src/draw_data_sources.R) |
 | [`Flow chart.png`](../Images/Flow%20chart.png) | Template of a flow chart. The counts are still "x,xxx" |
 | [`fixed effects trace plot anti-infective.png`](../Images/fixed%20effects%20trace%20plot%20anti-infective.png), [`random effects trace plot of anti_inf_VCV.png`](../Images/random%20effects%20trace%20plot%20of%20anti_inf_VCV.png) | Checks of whether the model settled, for the anti-infective class |
 | [`tinidazole.png`](../Images/tinidazole.png) | An unlabeled test plot of the anti-infective model against payments |
