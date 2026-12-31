@@ -1,4 +1,3 @@
-setwd("C:/Users/jguido/Dropbox (Personal)/Pharma_Influence/Guido_Working_file")
 
 # Installing
 install.packages("readr")
@@ -7,22 +6,23 @@ install.packages("sqldf")
 install.packages("tidyverse")
 
 # Loading
-library("sqldf", lib.loc="~/R/win-library/3.2")
-library("qdapRegex", lib.loc="~/R/win-library/3.2")
-library("sqldf", lib.loc="~/R/win-library/3.2")
-library("readr")
+library(sqldf)
+library(qdapRegex)
+library(readr)
 library(tidyverse)
 library(Hmisc)
 
-Prescriber <- read.csv("C:/Users/jguido/Dropbox (Personal)/Pharma_Influence/Guido_Working_file/Prescriber.csv", stringsAsFactors=FALSE)
+Prescriber <- read.csv("~/Dropbox/Pharma_Influence/Guido_Working_file/Prescriber.csv", stringsAsFactors=FALSE)
 
-PaySum <- read.csv("C:/Users/jguido/Dropbox (Personal)/Pharma_Influence/Guido_Working_file/paymentSummary.csv", stringsAsFactors=FALSE)
+PaySum <- read.csv("~/Dropbox/Pharma_Influence/Guido_Working_file/paymentSummary.csv", stringsAsFactors=FALSE)
 
-StudyGroup <- read.csv("C:/Users/jguido/Dropbox (Personal)/Pharma_Influence/Guido_Working_file/StudyGroupR1.csv", stringsAsFactors=FALSE)
+StudyGroup <- read.csv("~/Dropbox/Pharma_Influence/Guido_Working_file/StudyGroup_Final.csv", stringsAsFactors=FALSE)
 
-OP_Names <- read.csv("D:/muffly/data/Originals/PHPRFL_P062918/OP_PH_PRFL_SPLMTL_P06292018.csv", header=TRUE, stringsAsFactors=FALSE)
+OP_Names <- read.csv("~/Dropbox/Pharma_Influence/Data/Open_Payments/OP_PH_PRFL_SPLMTL_P01172020.csv", header=TRUE, stringsAsFactors=FALSE)
 
-Physician_Compare_National_Downloadable_File <- read.csv("C:/Users/jguido/Dropbox (Personal)/Pharma_Influence/Guido_Working_file/Physician_Compare_National_Downloadable_File.csv", stringsAsFactors=FALSE)
+Physician_Compare_National_Downloadable_File <- read.csv("~/Dropbox/Pharma_Influence/Data/Physician_Compare/Physician_Compare_National_Downloadable_File.csv", stringsAsFactors=FALSE)
+
+# removed dups from PCND
 
 Physician_Compare_National_Downloadable_File <- sqldf(' select NPI from Physician_Compare_National_Downloadable_File group by NPI')
 
@@ -58,9 +58,9 @@ Prescriber$DrugName <- tolower(Prescriber$DrugName)
 Prescriber$GenericName <- tolower(Prescriber$GenericName)
 
 #Load Class Data
-Payment_Class <- read.csv("C:/Users/jguido/Dropbox (Personal)/Pharma_Influence/Guido_Working_file/Payment_Class.csv", stringsAsFactors=FALSE)
+Payment_Class <- read.csv("~/Dropbox/Pharma_Influence/Data/Category_Data/Payment_Class.csv", stringsAsFactors=FALSE)
 
-Prescription_Class <- read.csv("C:/Users/jguido/Dropbox (Personal)/Pharma_Influence/Guido_Working_file/Prescription_Class.csv", stringsAsFactors=FALSE)
+Prescription_Class <- read.csv("~/Dropbox/Pharma_Influence/Data/Category_Data/Prescription_Class.csv", stringsAsFactors=FALSE)
 
 ClassList <- sqldf('select Payment_Class.Class from Payment_Class group by Payment_Class.Class')
 
@@ -73,6 +73,9 @@ PaySum <- sqldf('select PaySum.*, StudyGroup.NPI from PaySum left outer join Stu
 Prescriber <- sqldf('select Prescriber.*, Prescription_Class.Class, Prescription_Class.Drug from Prescriber left outer join Prescription_Class on Prescriber.DrugName = Prescription_Class.DrugName')
 Prescriber <- Prescriber[!is.na(Prescriber$Class),]
 
-write_rds(StudyGroup, "StudyGroup.rds")
-write_rds(PaySum, "PaySum.rds"  )
-write_rds(Prescriber, "Prescriber.rds")
+write_rds(StudyGroup, "~/Dropbox/Pharma_Influence/Guido_Working_file/StudyGroup.rds")
+write_rds(PaySum, "~/Dropbox/Pharma_Influence/Guido_Working_file/PaySum.rds"  )
+write_rds(Prescriber, "~/Dropbox/Pharma_Influence/Guido_Working_file/Prescriber.rds")
+
+rm(list=ls()) 
+gc()
