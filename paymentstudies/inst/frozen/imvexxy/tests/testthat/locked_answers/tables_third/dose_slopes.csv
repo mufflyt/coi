@@ -1,0 +1,71 @@
+dose,group,part,outcome,doctors,estimate,low,high,lowest_estimate,highest_estimate
+Dollars,None visible in the two years before,For each doubling,"Claims, hidden counts as 0",241,0.19636350857243243,-0.5826437401076761,1.0194564125947707,NA,NA
+Dollars,None visible in the two years before,For each doubling,"Claims, hidden counts as 10",241,0.12141928728937387,-0.4673029312147417,0.7731094763692703,NA,NA
+Dollars,None visible in the two years before,For each doubling,At least 11 claims,241,0.007494422128305892,-0.011534080889293374,0.026058839902252558,NA,NA
+Dollars,None visible in the two years before,For each doubling,At least 25 claims,241,0.01064163331573604,-0.001000817140731941,0.03413949836082561,NA,NA
+Dollars,None visible in the two years before,For each doubling,At least 50 claims,241,-0.0124360714811369,-0.0203724874005887,-0.0013122519729009887,NA,NA
+Dollars,None visible in the two years before,For each doubling,"Claims, widest limits for hidden counts",241,NA,-3.041237707500848,3.1794135900153555,-2.1803622436295265,2.4981450394913325
+Dollars,None visible in the two years before,"Bending, squared term","Claims, hidden counts as 0",241,-0.17450290077697958,-0.373187931597624,0.4403556703045768,NA,NA
+Dollars,None visible in the two years before,"Bending, squared term",At least 11 claims,241,-0.0032730955325612067,-0.006869486386398776,0.01732994252914147,NA,NA
+Dollars,None visible in the two years before,Check: other drugs,Nitrofurantoin claims,241,-0.13815816622886284,-0.22806236912164407,0.005522232744145868,NA,NA
+Dollars,None visible in the two years before,Check: other drugs,Other bladder drug claims,241,1.0093543039873831,-0.026959655725915438,1.6611089998554311,NA,NA
+Dollars,None visible in the two years before,Check: $100 or less,"Claims, hidden counts as 0",198,0.4388826564229372,-1.1134954735147882,2.0515020544144704,NA,NA
+Dollars,None visible in the two years before,Check: $100 or less,"Claims, hidden counts as 10",198,0.37606177437824745,-0.9024407461745203,1.6214847331838456,NA,NA
+Dollars,None visible in the two years before,Check: $100 or less,At least 11 claims,198,0.00628208820446893,-0.02110547273402678,0.04389232144617195,NA,NA
+Dollars,None visible in the two years before,Check: $100 or less,At least 25 claims,198,0.01930216299969898,-0.02344290802061312,0.06959284565278134,NA,NA
+Dollars,None visible in the two years before,Check: $100 or less,At least 50 claims,198,-0.015890722780521435,-0.030791883443543576,-0.001705942028689747,NA,NA
+Dollars,"All newly paid, adjusted for history",For each doubling,"Claims, hidden counts as 0",313,0.19043956259661976,0.1857442061510337,1.4404988864972326,NA,NA
+Dollars,"All newly paid, adjusted for history",For each doubling,"Claims, hidden counts as 10",313,0.11076254841060465,0.09172466975802926,0.9317165045111617,NA,NA
+Dollars,"All newly paid, adjusted for history",For each doubling,At least 11 claims,313,0.007967701418601536,0.004893670631770659,0.05087823819860714,NA,NA
+Dollars,"All newly paid, adjusted for history",For each doubling,At least 25 claims,313,0.004437403738572664,-0.003849288890707971,0.044376272009240825,NA,NA
+Dollars,"All newly paid, adjusted for history",For each doubling,At least 50 claims,313,-0.009221251101353332,-0.008324821371950938,-0.0015894244679001339,NA,NA
+Dollars,"All newly paid, adjusted for history",For each doubling,"Claims, widest limits for hidden counts",313,NA,-1.7496264190410753,3.1695726474661274,-1.6614902735230561,1.9626923845302804
+Dollars,"All newly paid, adjusted for history","Bending, squared term","Claims, hidden counts as 0",313,0.023089468827612467,-0.829076592007739,0.7407575138714215,NA,NA
+Dollars,"All newly paid, adjusted for history","Bending, squared term",At least 11 claims,313,-0.0023448815609883023,-0.026026652331793975,0.015472532201569885,NA,NA
+Dollars,"All newly paid, adjusted for history",Check: earlier trend,"Claims, hidden counts as 0",313,0.16239031772276868,-0.2617875010364694,1.344940671797545,NA,NA
+Dollars,"All newly paid, adjusted for history",Check: earlier trend,"Claims, hidden counts as 10",313,0.19506635284438392,-0.2743301873280005,1.3434819938219023,NA,NA
+Dollars,"All newly paid, adjusted for history",Check: earlier trend,At least 11 claims,313,-0.003267603512161528,-0.008490511551355061,0.0038022995530356627,NA,NA
+Dollars,"All newly paid, adjusted for history",Check: earlier trend,At least 25 claims,313,0.005916398543098003,-0.008775126900007287,0.024682222425575544,NA,NA
+Dollars,"All newly paid, adjusted for history",Check: earlier trend,At least 50 claims,313,-0.0036261666209653665,-0.029113728580943188,0.03487059359007072,NA,NA
+Dollars,"All newly paid, adjusted for history",Check: other drugs,Nitrofurantoin claims,313,-0.09288810892169637,-0.34633460886883727,0.32865894104544774,NA,NA
+Dollars,"All newly paid, adjusted for history",Check: other drugs,Other bladder drug claims,313,0.7879074411604176,0.30893217738880685,1.1890127760126685,NA,NA
+Dollars,"All newly paid, adjusted for history",Check: $100 or less,"Claims, hidden counts as 0",255,0.0987210877534228,-0.8247447323566581,0.41932011560374527,NA,NA
+Dollars,"All newly paid, adjusted for history",Check: $100 or less,"Claims, hidden counts as 10",255,0.04986728655031652,-0.6787369110418848,0.40235214212644294,NA,NA
+Dollars,"All newly paid, adjusted for history",Check: $100 or less,At least 11 claims,255,0.004885380120310548,-0.020958374045134752,0.007790163752852902,NA,NA
+Dollars,"All newly paid, adjusted for history",Check: $100 or less,At least 25 claims,255,0.0021526944558687496,-0.016672153421578906,0.021066866805181203,NA,NA
+Dollars,"All newly paid, adjusted for history",Check: $100 or less,At least 50 claims,255,-0.014253150815435989,-0.0371685060538326,-0.001973569094629724,NA,NA
+Payments,None visible in the two years before,For each doubling,"Claims, hidden counts as 0",241,2.353046833740244,1.5983685517729458,5.532283167246177,NA,NA
+Payments,None visible in the two years before,For each doubling,"Claims, hidden counts as 10",241,1.7268916153362834,1.050419292706364,4.047621043439577,NA,NA
+Payments,None visible in the two years before,For each doubling,At least 11 claims,241,0.06261552184039601,0.027319849777306757,0.15415793881940337,NA,NA
+Payments,None visible in the two years before,For each doubling,At least 25 claims,241,0.06396529042180203,0.04186706241305167,0.16268630967584405,NA,NA
+Payments,None visible in the two years before,For each doubling,At least 50 claims,241,-0.007378589101229083,-0.028190679478947576,0.004992446146018833,NA,NA
+Payments,None visible in the two years before,For each doubling,"Claims, widest limits for hidden counts",241,NA,-3.879034561113913,9.61698011696562,-2.8481916157226776,6.9281300647992055
+Payments,None visible in the two years before,"Bending, squared term","Claims, hidden counts as 0",241,3.2352561817916294,0.526771087737616,10.766746782060594,NA,NA
+Payments,None visible in the two years before,"Bending, squared term",At least 11 claims,241,0.056549868626881765,-0.019242092156282628,0.31545409431025045,NA,NA
+Payments,None visible in the two years before,Check: other drugs,Nitrofurantoin claims,241,0.06345591122184645,-0.1156961281784558,0.6109506103882312,NA,NA
+Payments,None visible in the two years before,Check: other drugs,Other bladder drug claims,241,-0.3209183703720374,-1.3776194268209485,1.1269488382689772,NA,NA
+Payments,None visible in the two years before,Check: $100 or less,"Claims, hidden counts as 0",198,2.892538799764282,1.2073968132200399,5.630096612418211,NA,NA
+Payments,None visible in the two years before,Check: $100 or less,"Claims, hidden counts as 10",198,2.186777565124565,0.7008354003905488,4.0578983425375,NA,NA
+Payments,None visible in the two years before,Check: $100 or less,At least 11 claims,198,0.07057612346397173,0.029503997023803647,0.15721982698807102,NA,NA
+Payments,None visible in the two years before,Check: $100 or less,At least 25 claims,198,0.08127222908856474,0.04914939620733588,0.16776427116996726,NA,NA
+Payments,None visible in the two years before,Check: $100 or less,At least 50 claims,198,-0.004434928253363129,-0.03064156577770859,0.018851007117327595,NA,NA
+Payments,"All newly paid, adjusted for history",For each doubling,"Claims, hidden counts as 0",313,1.103552015315403,-0.2899791693702006,4.206590289690769,NA,NA
+Payments,"All newly paid, adjusted for history",For each doubling,"Claims, hidden counts as 10",313,0.6307071322382125,-0.7040804315461585,2.8617986657101655,NA,NA
+Payments,"All newly paid, adjusted for history",For each doubling,At least 11 claims,313,0.047284488307718885,0.02101271894036607,0.13447916239806046,NA,NA
+Payments,"All newly paid, adjusted for history",For each doubling,At least 25 claims,313,0.02818157706313564,0.0054671788887531185,0.11001831989666859,NA,NA
+Payments,"All newly paid, adjusted for history",For each doubling,At least 50 claims,313,-0.01392084620963487,-0.044059427116727896,-0.0035557379531850246,NA,NA
+Payments,"All newly paid, adjusted for history",For each doubling,"Claims, widest limits for hidden counts",313,NA,-4.304864271238553,7.04179598462298,-2.8851829274912464,4.619442075044863
+Payments,"All newly paid, adjusted for history","Bending, squared term","Claims, hidden counts as 0",313,2.1671146980560585,-6.579947244382404,7.33017419898109,NA,NA
+Payments,"All newly paid, adjusted for history","Bending, squared term",At least 11 claims,313,0.050721474396143704,-0.16638661826042234,0.25582884336918865,NA,NA
+Payments,"All newly paid, adjusted for history",Check: earlier trend,"Claims, hidden counts as 0",313,-0.49683178407362516,-1.6931079913673142,0.7224601918189067,NA,NA
+Payments,"All newly paid, adjusted for history",Check: earlier trend,"Claims, hidden counts as 10",313,-0.39625435027478684,-1.5663959263182683,0.8420019157375953,NA,NA
+Payments,"All newly paid, adjusted for history",Check: earlier trend,At least 11 claims,313,-0.010057743379883839,-0.025043515033706852,-0.009364325725831065,NA,NA
+Payments,"All newly paid, adjusted for history",Check: earlier trend,At least 25 claims,313,-0.032119772160641914,-0.06771453909530714,0.009089043441546424,NA,NA
+Payments,"All newly paid, adjusted for history",Check: earlier trend,At least 50 claims,313,-0.01079784707309198,-0.035124864013604276,0.030237379543117823,NA,NA
+Payments,"All newly paid, adjusted for history",Check: other drugs,Nitrofurantoin claims,313,-0.06759372310654885,-0.7174818827566785,0.6326414505361592,NA,NA
+Payments,"All newly paid, adjusted for history",Check: other drugs,Other bladder drug claims,313,0.44693088655409197,-1.0015432196546623,0.9508109984975849,NA,NA
+Payments,"All newly paid, adjusted for history",Check: $100 or less,"Claims, hidden counts as 0",255,1.5857616691193268,-0.18322180460893217,3.8628404765100335,NA,NA
+Payments,"All newly paid, adjusted for history",Check: $100 or less,"Claims, hidden counts as 10",255,1.0555144612067715,-0.19519283158176057,2.867503566431865,NA,NA
+Payments,"All newly paid, adjusted for history",Check: $100 or less,At least 11 claims,255,0.053024720791255524,-4.6876390181265284e-4,0.10438191939709192,NA,NA
+Payments,"All newly paid, adjusted for history",Check: $100 or less,At least 25 claims,255,0.036449363597960145,-0.016185064681010542,0.1034883502615607,NA,NA
+Payments,"All newly paid, adjusted for history",Check: $100 or less,At least 50 claims,255,-0.0040545456025919135,-0.026657533994577903,0.02279426395322897,NA,NA

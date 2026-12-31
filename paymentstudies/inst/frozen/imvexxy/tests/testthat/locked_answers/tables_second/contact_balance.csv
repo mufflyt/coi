@@ -1,0 +1,4 @@
+characteristic,paid,comparison,comparison_added,difference_before,difference_plan,difference_added
+"Any payment about another product, year before",0.28164556962025317,NA,NA,-0.009289770834913131,-0.012103288711752558,1.5837465382736592e-4
+"Number of those payments, log scale",0.20420365451453254,NA,NA,-0.008679794733785584,-0.010530357455058635,2.0817662469487959e-4
+"Any payment about Vesicare, year before",0.04113924050632911,NA,NA,-0.025310561077608464,-0.028582976910450662,-8.306305665984289e-4

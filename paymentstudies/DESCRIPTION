@@ -1,0 +1,18 @@
+Package: paymentstudies
+Title: Rerun and Draw the Mirabegron and Imvexxy Payment Studies
+Version: 1.0.0
+Authors@R: person("Tyler", "Muffly", role = c("aut", "cre"), email = "maintainer@example.org")
+Description: Two studies of first industry payments and later prescribing by
+    obstetrician-gynecologists, on mirabegron and on Imvexxy. One command reruns each
+    study with the code that gave its results, writes down what it ran on, and compares
+    the new tables with the saved ones. Other functions draw the figures. The package
+    holds group totals only and no physician-level data.
+License: file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.3.0)
+Imports: assertthat, DBI, dplyr (>= 1.1.0), duckdb, ggplot2 (>= 3.4.0), grDevices,
+    patchwork, purrr (>= 1.0.0), ragg, readr, rlang, scales, stats, stringr, tibble,
+    tidyr, tools, utils
+Suggests: testthat (>= 3.0.0), withr
+Config/testthat/edition: 3
+RoxygenNote: 7.3.1

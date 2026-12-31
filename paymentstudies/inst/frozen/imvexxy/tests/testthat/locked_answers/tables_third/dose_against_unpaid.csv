@@ -1,0 +1,21 @@
+dose,group,outcome,band,paid_doctors,comparison_doctors,difference,low,high
+Dollars,None visible in the two years before,"Claims, hidden counts as 0",$25 or less,76,836,7.9760081410119,6.2978318454543185,11.010036219063474
+Dollars,None visible in the two years before,"Claims, hidden counts as 0",more than $25 to $50,68,836,6.353219469163249,4.948723582435843,9.880378898039904
+Dollars,None visible in the two years before,"Claims, hidden counts as 0","more than $50 to $100, or more than $100",97,836,8.590773207138444,6.551437682680085,9.15373410647888
+Dollars,None visible in the two years before,At least 11 claims,$25 or less,76,836,0.28217782109924244,0.2299815024212108,0.37308422477556835
+Dollars,None visible in the two years before,At least 11 claims,more than $25 to $50,68,836,0.18905264638163474,0.14944850279084704,0.2898927151359714
+Dollars,None visible in the two years before,At least 11 claims,"more than $50 to $100, or more than $100",97,836,0.27030161270304404,0.20384498722845412,0.3066169819829044
+Dollars,"All newly paid, adjusted for history","Claims, hidden counts as 0",$25 or less,94,961,6.378152268864448,3.207514764967442,8.612578441465963
+Dollars,"All newly paid, adjusted for history","Claims, hidden counts as 0",more than $25 to $50,90,961,4.312299986429334,2.3527373155700726,5.864470150698482
+Dollars,"All newly paid, adjusted for history","Claims, hidden counts as 0","more than $50 to $100, or more than $100",129,961,6.598034678752097,5.028444143505581,7.8081853798540095
+Dollars,"All newly paid, adjusted for history",At least 11 claims,$25 or less,94,961,0.22871619732632975,0.14355144688466476,0.2645529853514212
+Dollars,"All newly paid, adjusted for history",At least 11 claims,more than $25 to $50,90,961,0.14337209326998962,0.08375226475717286,0.1653457458868591
+Dollars,"All newly paid, adjusted for history",At least 11 claims,"more than $50 to $100, or more than $100",129,961,0.20715955697465077,0.16055930912816313,0.23552588683423112
+Payments,None visible in the two years before,"Claims, hidden counts as 0",one,164,836,6.724274881766615,4.557534149489046,9.179448859839786
+Payments,None visible in the two years before,"Claims, hidden counts as 0","two, or three or more",77,836,9.995331402727729,8.379071543375746,11.865885963053904
+Payments,None visible in the two years before,At least 11 claims,one,164,836,0.22696275123481163,0.16223868981099074,0.297382746579351
+Payments,None visible in the two years before,At least 11 claims,"two, or three or more",77,836,0.30312291289825927,0.2572137394024153,0.3527892818925946
+Payments,"All newly paid, adjusted for history","Claims, hidden counts as 0",one,209,961,5.539099301324696,4.1598915920282495,6.564146345794448
+Payments,"All newly paid, adjusted for history","Claims, hidden counts as 0","two, or three or more",104,961,6.557804453435619,4.496575269211907,8.644487262471168
+Payments,"All newly paid, adjusted for history",At least 11 claims,one,209,961,0.1794764347381652,0.15433728282539208,0.22297993289007165
+Payments,"All newly paid, adjusted for history",At least 11 claims,"two, or three or more",104,961,0.22707943515631018,0.17400800530211308,0.2881789477212674

@@ -1,0 +1,7 @@
+name,path
+reference,/path/to/obgyn_reference_list.csv
+link_1,/path/to/CMS_Open_Payments_Profile_Supplement.csv
+link_2,/path/to/OP_Matched_smaller.csv
+payments,/Volumes/your_drive/open_payments_merged_2013_2024.duckdb
+partd,/Volumes/your_drive/medicare_partd_v12.duckdb
+partd_later,/Volumes/your_drive/medicare_partd_2023_2024.duckdb

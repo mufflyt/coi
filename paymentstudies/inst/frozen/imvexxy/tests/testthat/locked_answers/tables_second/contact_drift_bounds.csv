@@ -1,0 +1,15 @@
+version,assumption,drift_size,smallest,largest,low,high
+1a Adjusted,Yearly drift up to this many times the largest earlier one,0,0.1990744323671542,0.1990744323671542,0.15186636531334452,0.2419596550480376
+1a Adjusted,Yearly drift up to this many times the largest earlier one,0.5,0.18677463185552415,0.21137423287878424,0.13239061717463046,0.2570658078193461
+1a Adjusted,Yearly drift up to this many times the largest earlier one,1,0.17447483134389408,0.2236740333904143,0.11291486903591634,0.27577395476614597
+1a Adjusted,Yearly drift up to this many times the largest earlier one,1.5,0.16217503083226403,0.23597383390204435,0.09343912089720227,0.2944821017129459
+1a Adjusted,Yearly drift up to this many times the largest earlier one,2,0.149875230320634,0.2482736344136744,0.07396337275848819,0.3131989576820852
+1a Adjusted,Smallest drift that reaches zero,3.73,NA,NA,NA,NA
+1a Adjusted,Last yearly drift continues,NA,0.1841993657312557,0.1841993657312557,0.1180204513778742,0.2520002301117404
+1b Only doctors in contact,Yearly drift up to this many times the largest earlier one,0,0.17679457143142774,0.17679457143142774,0.14193457415240063,0.2517879297067002
+1b Only doctors in contact,Yearly drift up to this many times the largest earlier one,0.5,0.15360395969215732,0.19998518317069816,0.11647876476617497,0.26664160116676655
+1b Only doctors in contact,Yearly drift up to this many times the largest earlier one,1,0.1304133479528869,0.22317579490996858,0.08963085744285945,0.281495272626833
+1b Only doctors in contact,Yearly drift up to this many times the largest earlier one,1.5,0.1072227362136165,0.24636640664923898,0.06278295011954396,0.2965233404098247
+1b Only doctors in contact,Yearly drift up to this many times the largest earlier one,2,0.08403212447434608,0.26955701838850943,0.035935042796228445,0.3212622375990508
+1b Only doctors in contact,Smallest drift that reaches zero,2.58,NA,NA,NA,NA
+1b Only doctors in contact,Last yearly drift continues,NA,0.15748667077790124,0.15748667077790124,0.10895727440393525,0.2490130460876847
