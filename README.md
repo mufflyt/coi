@@ -2,6 +2,11 @@
 # Association of Industry Payments to Obstetrician-Gynecologists and Prescription Behavior: an observational study using Open Payments and Medicare Part D Data
 Muffly, Archer, Guido, Ferber, Schwarz
 
+## The 2020 manuscript code
+
+[`Pharma_influence`](Pharma_influence) holds the 2020 version of the code, with the
+missing-data, demographics and manuscript-table scripts.
+
 ## Later studies: mirabegron and Imvexxy
 
 [`paymentstudies`](paymentstudies) is an R package with two later studies on the same
