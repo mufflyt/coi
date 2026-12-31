@@ -15,6 +15,23 @@ a line of it was altered. The package holds group totals only, and no doctor's n
 **Where it stands, December 31, 2026:** both studies were rerun on the real files. All 99
 saved tables came out the same: 47 for mirabegron and 52 for Imvexxy.
 
+## Nearest prior work
+
+- **The design.** Carey C, Lieber EMJ, Miller S. Drug firms' payments and physicians'
+  prescribing behavior in Medicare Part D. *J Public Econ*. 2021;197:104402.
+  [doi:10.1016/j.jpubeco.2021.104402](https://doi.org/10.1016/j.jpubeco.2021.104402).
+  Follows prescribing around payments made in 2013 to 2015.
+- **Mirabegron.** Modi PK, Wang Y, Kirk PS, Dupree JM, Singer EA, Chang SL. The receipt of
+  industry payments is associated with prescribing promoted alpha-blockers and overactive
+  bladder medications. *Urology*. 2018;117:50-56.
+  [doi:10.1016/j.urology.2018.04.008](https://doi.org/10.1016/j.urology.2018.04.008).
+  Compares paid with unpaid prescribers, mirabegron among the drugs.
+- **Vibegron.** Polcari K, Hyman MJ, Skolarus TA, Sales AE, Meltzer DO, Modi PK. Industry
+  payments for vibegron and prescribing patterns among urologic clinicians. *JAMA Health
+  Forum*. 2023;4(12):e234020.
+  [doi:10.1001/jamahealthforum.2023.4020](https://doi.org/10.1001/jamahealthforum.2023.4020).
+  Cross-sectional, in urology practices.
+
 ## Install
 
 From this folder, in R 4.3 or later:
